@@ -21,4 +21,4 @@ A high-end, immersive real estate web experience built with a "scrollytelling" a
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/raw-algo-real-estate.git](https://github.com/YOUR_USERNAME/raw-algo-real-estate.git)
+   git clone [https://github.com/shishirsingh-dev/raw-algo-real-estate.git](https://github.com/shishirsingh-dev/raw-algo-real-estate.git)
